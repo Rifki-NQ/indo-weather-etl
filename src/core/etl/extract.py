@@ -18,7 +18,7 @@ logger = logging.getLogger(__name__)
 
 
 class ExtractForecast:
-    BASE_URL = "https://api.bmkg.go.id/publik/prakiraan-cuaca?adm4="
+    BASE_URL = "https://www.bmkg.go.id/publik/cuaca/"
     REQUEST_TIMEOUT = 3.0
     RETRY_MAX_ATTEMPT = 5
     RETRY_DELAY = 5.0
